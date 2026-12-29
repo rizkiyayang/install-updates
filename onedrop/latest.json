@@ -1,8 +1,8 @@
 {
   "packageName": "com.rizki.onedrop",
-  "versionCode": 62,
-  "versionName": "0.9.4",
+  "versionCode": 63,
+  "versionName": "0.9.5",
   "minSdk": 29,
-  "size": 858234,
-  "sha256": "19b28c61266530edcde59c60148eb3fb09c07106962677680b8cb375f8520e20"
+  "size": 854138,
+  "sha256": "991b7fd8141390e7953c25931dc8d71691478a6d060247e13c1da10122e48d65"
 }
